@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daylist | Task workspace</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="todo.js" defer></script>
+</head>
+<body>
+  <main class="workspace">
+    <header>
+      <div class="brand"><span class="brand-icon" aria-hidden="true">✓</span> DAYLIST</div>
+      <p class="eyebrow">PERSONAL WORKSPACE</p>
+      <h1>Daily tasks</h1>
+      <p class="subtitle">Capture what needs doing and keep track of your progress.</p>
+    </header>
+    <form id="add-form" class="add-form">
+      <label for="task-input">New task</label>
+      <div class="add-row">
+        <input id="task-input" maxlength="160" required placeholder="What would you like to do?" autocomplete="off">
+        <button type="submit">Add Task</button>
+      </div>
+      <p id="notice" class="notice" role="status"></p>
+    </form>
+    <div class="columns">
+      <section class="list-panel" aria-labelledby="pending-heading">
+        <div class="panel-head"><h2 id="pending-heading">Pending Tasks</h2><span id="pending-count" class="count">0 pending</span></div>
+        <ul id="pending"></ul>
+      </section>
+      <section class="list-panel" aria-labelledby="completed-heading">
+        <div class="panel-head"><h2 id="completed-heading">Completed Tasks</h2><span id="completed-count" class="count done-count">0 completed</span></div>
+        <ul id="completed"></ul>
+      </section>
+    </div>
+    <footer>Tasks are saved in this browser.</footer>
+  </main>
+</body>
+</html>
